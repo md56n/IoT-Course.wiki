@@ -38,6 +38,10 @@ Connect Wifi Module and to transmit the data to ThingSpeak
 [https://youtu.be/tMAYSYKXId4](https://youtu.be/tMAYSYKXId4)
 
 # Parameters
+The PPD42NS has a default of pin 8, and the UV senor of pin 0. We can change the pin in our program.
 
-# Evaluation
+# Evaluation & Discussion
+Initially we had errors in our program but we were just missing some libraries which we downloaded. We were using a faulty WiFi module but we replaced it.
+
 # Conclusion
+Most of our time was spent solving the program errors and fixing the WiFi, but we were able to view the results on our LCD and on ThingSpeak.
