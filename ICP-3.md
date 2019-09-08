@@ -19,11 +19,20 @@ Connect Wifi Module and to transmit the data to ThingSpeak
 ![](https://github.com/md56n/IoT/blob/master/8.png)
 4. Monitor the data on our mobile device
 
-# Circuit Diagram
+# Circuit Diagrams
 ![](https://github.com/md56n/IoT/blob/master/temp.jpg)
 ![](https://github.com/md56n/IoT/blob/master/barometer.jpg)
 ![](https://github.com/md56n/IoT/blob/master/dust.jpg)
 
+# Videos
+[https://youtu.be/p8MGQr4Gpuw](https://youtu.be/p8MGQr4Gpuw)
+[https://youtu.be/PeRGZZK9OIo](https://youtu.be/PeRGZZK9OIo)
+[https://youtu.be/PLOW34NdzlM](https://youtu.be/PLOW34NdzlM)
+[https://youtu.be/kvV9fEn91-A](https://youtu.be/kvV9fEn91-A)
+[https://youtu.be/HEqRSqNjAmE](https://youtu.be/HEqRSqNjAmE)
+[https://youtu.be/tMAYSYKXId4](https://youtu.be/tMAYSYKXId4)
+
 # Parameters
+
 # Evaluation
 # Conclusion
