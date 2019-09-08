@@ -10,6 +10,14 @@ Connect Wifi Module and to transmit the data to ThingSpeak
 2. Connect Wifi Module and set up the WiFi name and password in the program
 3. Set up ThingSpeak to view the weather information online
 ![](https://github.com/md56n/IoT/blob/master/1.png)
+![](https://github.com/md56n/IoT/blob/master/2.png)
+![](https://github.com/md56n/IoT/blob/master/3.png)
+![](https://github.com/md56n/IoT/blob/master/4.png)
+![](https://github.com/md56n/IoT/blob/master/5.png)
+![](https://github.com/md56n/IoT/blob/master/6.png)
+![](https://github.com/md56n/IoT/blob/master/7.png)
+![](https://github.com/md56n/IoT/blob/master/8.png)
+4. Monitor the data on our mobile device
 
 # Circuit Diagram
 
