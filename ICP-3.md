@@ -1,9 +1,18 @@
 # Introduction
-  We used an Arduino UNO to make a weather sensor using a temperature sensor module, barometer module, light sensor module, UV sensor module, and a dust sensor module. Our ICP then displayed the results on an IDE monitor.
+We used an Arduino UNO to make a weather station using a temperature sensor module, barometer module, light sensor module, UV sensor module, and a dust sensor module. Our circuit then displayed the results on an IDE monitor.
+
 # Objectives
-# Methods
-# Workflow
+Create a weather station to display information on LCD
+Connect Wifi Module and to transmit the data to ThingSpeak
+
+# Methods and Workflow
+1. Connect each sensor and the LCD module to Arduino so the weather information can display on LCD
+2. Connect Wifi Module and set up the WiFi name and password in the program
+3. Set up ThingSpeak to view the weather information online
+
+
 # Circuit Diagram
+
 # Parameters
 # Evaluation
 # Conclusion
