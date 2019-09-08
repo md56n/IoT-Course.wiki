@@ -9,7 +9,7 @@ Connect Wifi Module and to transmit the data to ThingSpeak
 1. Connect each sensor and the LCD module to Arduino so the weather information can display on LCD
 2. Connect Wifi Module and set up the WiFi name and password in the program
 3. Set up ThingSpeak to view the weather information online
-
+![](https://github.com/md56n/IoT/blob/master/1.png)
 
 # Circuit Diagram
 
