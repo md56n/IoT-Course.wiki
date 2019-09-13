@@ -1,1 +1,2 @@
 new
+connecting to bluetooth
