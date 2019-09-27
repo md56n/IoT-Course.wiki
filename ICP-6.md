@@ -9,7 +9,7 @@ Build sample flows on Node RED using different nodes.
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/ChangeCode.png)
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/ChangeDemo.png)
 2. Set up flow using the rbe node and write code for the rbe node.
-![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/RBEDemoCode.png)
+![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/RBECode.png)
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/RBEDemo.png)
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/RBEDemoSuccess.png)
 3. Set up flow using range node and write code for the range node.
