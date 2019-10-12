@@ -26,6 +26,10 @@ Build sample flows on Node RED using different nodes.
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/RangeDemo.png)
 ![](https://github.com/md56n/IoT/blob/master/ICP%206/Documentation/SwitchDemo.png)
 
+# Videos
+[Change Switch Range HTTP](https://youtu.be/EPOv5EWiF0c)
+[MQTT](https://youtu.be/aR49fIwE3LI)
+
 # Parameters
 None
 
