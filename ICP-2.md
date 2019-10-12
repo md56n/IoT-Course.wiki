@@ -10,14 +10,14 @@ Connect Puls Sensor and LCD module to Arduino so the BPM can display on LCD.
 Connect Wifi Module(ESP-8266) to Arduino and configure the SSID-WiFiname and password in the code.
 Create an account and a channel on ThingSpeak site.
 Integrate the API key to the code and monitor the data via ThingSpeak site.  
-[https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/ThingSpeak-Web.png](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/ThingSpeak-Web.png)
+![](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/ThingSpeak-Web.png)
 Download the ThingView and install the app on our cellphone.
 Monitor the data on our device.  
-[https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/Screenshot_Android.png](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/Screenshot_Android.png)
+![](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/Screenshot_Android.png)
 
 ## Circuit Diagram
 ![](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/Breadboard.png)
-[https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/CircuitDiagram.png](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/CircuitDiagram.png)
+![](https://github.com/md56n/IoT/blob/master/ICP%202/Documentation/CircuitDiagram.png)
  
 ## Video
 [https://www.youtube.com/watch?v=hN34hMVKEPY](https://www.youtube.com/watch?v=hN34hMVKEPY)
