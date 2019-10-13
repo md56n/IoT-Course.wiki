@@ -20,7 +20,7 @@ Build a sample flow on Node RED and using it to access openweathermap and post o
 ![](https://github.com/md56n/IoT/blob/master/ICP%205/Documentation/NodeRed.png)
 
 # Video
-![](https://youtu.be/6vk2YFctM_4)
+[https://youtu.be/6vk2YFctM_4](https://youtu.be/6vk2YFctM_4)
 
 # Parameters
 I needed to make a developer account on twitter to access the API keys
