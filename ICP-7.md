@@ -21,8 +21,7 @@ Build a flow on Node RED to control LED lights from an Arduino.
 
 # Videos
 [Celsius to Fahrenheit](https://youtu.be/JE8ve_P4wfw)
-Traffic Signals
-![](https://youtu.be/CXVhB6wqZX0)
+[Traffic Signals](https://youtu.be/CXVhB6wqZX0)
 
 # Parameters
 We had to code in a language we were not familiar with.
