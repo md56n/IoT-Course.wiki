@@ -20,8 +20,7 @@ Build a flow on Node RED to control LED lights from an Arduino.
 ![](https://github.com/md56n/IoT/blob/master/ICP%207/Documentation/Circuit%20Diagram.png)
 
 # Videos
-Celsius to Fahrenheit
-![](https://youtu.be/JE8ve_P4wfw)
+[Celsius to Fahrenheit](https://youtu.be/JE8ve_P4wfw)
 Traffic Signals
 ![](https://youtu.be/CXVhB6wqZX0)
 
