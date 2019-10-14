@@ -12,7 +12,8 @@ I set up the circuit and initialized the correct pins. To create the traffic lig
 [https://github.com/md56n/IoT/blob/master/ICP%201/Documentation/Breadboard2.png](https://github.com/md56n/IoT/blob/master/ICP%201/Documentation/Breadboard2.png)
 
 ## Video
-[youtube](youtube.com)
+[Spaceship Lights](https://www.youtube.com/watch?v=wbhCtQLj-qg)
+[Traffic Lights](https://www.youtube.com/watch?v=iLp8d8ihq70)
 
 ## Parameters
 The pins had to be initialized correctly.
