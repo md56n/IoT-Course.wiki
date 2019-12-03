@@ -1,7 +1,7 @@
 # Arduino Smarthome Hub
-Dawn Dixon - Weather reading
-Mikaela Cubon - Arduino setup  and alarm
-Sam Alhaiki - Smoke and flame detection
+Dawn Dixon - Weather reading  
+Mikaela Cubon - Arduino setup  and alarm  
+Sam Alhaiki - Smoke and flame detection  
 Abdullah Alotaibi - Mobile app
 
 ## Introduction
