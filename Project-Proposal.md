@@ -1,5 +1,8 @@
 # Arduino Smarthome Hub
-Dawn Dixon, Mikaela Cubon, Sam Alhaiki, and Abdullah Alotaibi
+Dawn Dixon - Weather reading
+Mikaela Cubon - Arduino setup  and alarm
+Sam Alhaiki - Smoke and flame detection
+Abdullah Alotaibi - Mobile app
 
 ## Introduction
 We are going to make a smart home hub to help the user to wake up and care for their home. It will wake the user with an alarm, turn on the lights, and read the date, time, and weather forecast. The hub will be attached to a smoke and flame detector that will alert the user on their phone if there is a fire.
