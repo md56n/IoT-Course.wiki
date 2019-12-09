@@ -1,4 +1,3 @@
-# Lab 2
 Dawn and Mikaela
 
 ## Introduction
