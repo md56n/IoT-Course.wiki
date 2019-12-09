@@ -21,3 +21,4 @@ none
 
 
 *Conclusion:
+Overall, the assignment was a success. The program detects words from the file and displays them for the user.
