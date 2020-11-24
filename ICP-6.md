@@ -1,5 +1,5 @@
 # Introduction
-I posted weather details from openweathermap on twitter
+I tested sample flows on Node RED
 
 # Objectives
 Build sample flows on Node RED using different nodes.
