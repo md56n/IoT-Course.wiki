@@ -11,5 +11,5 @@ ICP 7 - My team used Node RED to create a temperature converter, and Node Red an
 2ICP 3 - My team connected Arduino and Raspberry Pi to post on Twitter <br/>
 2ICP 4 5 - My team built a robot car to move with user input and use a sonar sensor <br/>
 Lab 2 - My team made a Raspberry Pi-based system that detects words from a wav file and displays it on the screen <br/>
-Project Proposal - My team planned to make an Arduino smarthome hub <br/>
-Project Report - Completed smarthome hub report is in the project folder
+Project Proposal - My team planned to make an Arduino smart home hub <br/>
+Project Report - Completed smart home hub report is in the project folder
